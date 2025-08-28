@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfólio — Agência LF</title>
+  <meta name="description" content="Portfólio de sites e landing pages da Agência LF.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio,line-clamp"></script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans'; }
+    .glass { backdrop-filter: blur(10px); background: color-mix(in oklab, #0b1220 65%, transparent); }
+  </style>
+</head>
+<body class="bg-[#0b0f1a] text-white">
+  <header class="sticky top-0 z-40 bg-[#0b0f1a]/70 backdrop-blur border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a class="font-extrabold text-xl tracking-tight"><span class="text-white">Agência</span> <span class="text-blue-400">LF</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-white/80">
+        <a href="#portfolio" class="hover:text-white transition">Portfólio</a>
+        <a href="#sobre" class="hover:text-white transition">Sobre</a>
+        <a href="#contato" class="px-4 py-2 rounded-xl bg-white text-black font-semibold hover:opacity-90 transition">Fale com a gente</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10">
+      <div class="absolute -top-40 -left-20 w-[36rem] h-[36rem] bg-blue-500/20 blur-[120px] rounded-full"></div>
+      <div class="absolute -bottom-40 -right-20 w-[32rem] h-[32rem] bg-cyan-400/20 blur-[120px] rounded-full"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">Websites e <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Landing Pages</span> que convertem</h1>
+      <p class="text-white/70 mt-4 md:text-lg">Seleção de projetos — desempenho, estética e UX alinhados aos objetivos do cliente.</p>
+    </div>
+  </section>
+
+  <section id="portfolio" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <div class="glass rounded-2xl border border-white/10 p-4 md:p-5">
+      <div class="flex flex-col md:flex-row gap-4 md:items-center md:justify-between">
+        <div class="flex gap-2 flex-wrap">
+          <select id="filterCategory" class="bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="all">Todas as categorias</option>
+            <option value="website">Website</option>
+            <option value="landing">Landing Page</option>
+            <option value="ecommerce">E-commerce</option>
+            <option value="institucional">Institucional</option>
+          </select>
+          <select id="filterTech" class="bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="all">Todas as tecnologias</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">JavaScript</option>
+            <option value="tailwind">Tailwind</option>
+          </select>
+          <select id="sortBy" class="bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="recent">Mais recentes</option>
+            <option value="alpha">A–Z</option>
+          </select>
+        </div>
+        <div class="relative">
+          <input id="search" type="search" placeholder="Buscar por nome, cliente ou tag..." class="w-full md:w-80 bg-white/5 border border-white/10 rounded-xl pl-10 pr-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"/>
+          <svg class="absolute left-3 top-2.5 w-5 h-5 text-white/50" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m21 21-4.3-4.3M11 19a8 8 0 1 1 0-16 8 8 0 0 1 0 16Z"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+    <div id="grid" class="grid gap-6 sm:gap-7 md:gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
+    <div id="emptyState" class="hidden text-center text-white/60 mt-10">Nenhum projeto encontrado com os filtros atuais.</div>
+  </section>
+
+  <section id="sobre" class="border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid md:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-extrabold">Do design ao deploy</h2>
+          <p class="text-white/70 mt-4">Somos a Agência LF (Lucas Lazzari & Felipe Keller). Unimos UI/UX, performance e SEO para criar sites que geram resultado real.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-white/10 bg-white/5">
+          <p class="text-sm text-white/70">Stack principal</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-lg bg-blue-500/15 text-blue-200 text-xs">HTML</span>
+            <span class="px-3 py-1 rounded-lg bg-blue-500/15 text-blue-200 text-xs">CSS</span>
+            <span class="px-3 py-1 rounded-lg bg-blue-500/15 text-blue-200 text-xs">JavaScript</span>
+            <span class="px-3 py-1 rounded-lg bg-blue-500/15 text-blue-200 text-xs">Tailwind</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="modal" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-black/70"></div>
+    <div class="relative max-w-5xl mx-auto mt-10 md:mt-20 bg-[#0b0f1a] border border-white/10 rounded-2xl overflow-hidden">
+      <button id="closeModal" class="absolute top-3 right-3 p-2 rounded-lg bg-white/10 hover:bg-white/20" aria-label="Fechar preview">✕</button>
+      <div class="grid md:grid-cols-2">
+        <img id="modalImg" src="" alt="Preview do projeto" class="w-full h-full object-cover bg-white/5">
+        <div class="p-6">
+          <h3 id="modalTitle" class="text-xl font-bold"></h3>
+          <p id="modalDesc" class="text-white/70 mt-2 text-sm"></p>
+          <div id="modalTags" class="mt-4 flex flex-wrap gap-2"></div>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a id="modalLive" href="#" target="_blank" class="px-4 py-2 rounded-xl bg-blue-500 hover:bg-blue-600 font-semibold">Abrir site</a>
+            <button id="backToPortfolio" class="px-4 py-2 rounded-xl border border-white/15 hover:border-white/30">Voltar ao portfólio</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const projects = [
+  {
+    "title": "Sol & Sabor — Cozinha Artesanal",
+    "slug": "sol-e-sabor",
+    "category": "website",
+    "tech": [
+      "html",
+      "css",
+      "tailwind",
+      "js"
+    ],
+    "client": "Sol & Sabor",
+    "year": 2025,
+    "description": "Cardápio digital com foco em conversão e UX.",
+    "cover": "assets/sol-e-sabor.jpg",
+    "live": "https://sol-e-sabor.vercel.app/",
+    "repo": ""
+  },
+  {
+    "title": "Studio Linha Clara — Arquitetura",
+    "slug": "studio-linha-clara",
+    "category": "website",
+    "tech": [
+      "html",
+      "css",
+      "tailwind",
+      "js"
+    ],
+    "client": "Studio Linha Clara",
+    "year": 2025,
+    "description": "Portfólio clean com foco em projetos residenciais.",
+    "cover": "assets/studio-linha-clara.jpg",
+    "live": "https://arquiteta-navy.vercel.app/",
+    "repo": ""
+  },
+  {
+    "title": "Food — Delivery Saudável",
+    "slug": "food-delivery",
+    "category": "website",
+    "tech": [
+      "html",
+      "css",
+      "js"
+    ],
+    "client": "Food",
+    "year": 2025,
+    "description": "Landing de restaurante com CTA e avaliações.",
+    "cover": "assets/food-delivery.jpg",
+    "live": "https://food-red-seven.vercel.app/",
+    "repo": ""
+  },
+  {
+    "title": "Nutricionista — Calculadora IMC",
+    "slug": "nutricionista-imc",
+    "category": "landing",
+    "tech": [
+      "html",
+      "css",
+      "tailwind",
+      "js"
+    ],
+    "client": "Dra. Nutri",
+    "year": 2025,
+    "description": "Landing com calculadora de IMC e captação de leads.",
+    "cover": "assets/nutricionista-imc.jpg",
+    "live": "https://nutricionista-mocha.vercel.app/",
+    "repo": ""
+  },
+  {
+    "title": "Teclas & Cordas | Escola de Música",
+    "slug": "teclas-e-cordas",
+    "category": "website",
+    "tech": [
+      "html",
+      "css",
+      "tailwind",
+      "js"
+    ],
+    "client": "Teclas & Cordas",
+    "year": 2025,
+    "description": "Site institucional com CTA para agendamento.",
+    "cover": "assets/teclas-e-cordas.jpg",
+    "live": "https://teclas-gold.vercel.app/",
+    "repo": ""
+  }
+];
+
+    const grid = document.getElementById('grid');
+    const emptyState = document.getElementById('emptyState');
+    const filterCategory = document.getElementById('filterCategory');
+    const filterTech = document.getElementById('filterTech');
+    const sortBy = document.getElementById('sortBy');
+    const search = document.getElementById('search');
+
+    function cardTemplate(p) {
+      const tags = p.tech.map(t => `<span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs">${t}</span>`).join('');
+      return `
+        <article class="reveal group rounded-2xl overflow-hidden border border-white/10 bg-white/5 hover:bg-white/[.06] transition">
+          <button data-slug="${p.slug}" class="open-modal block w-full text-left">
+            <div class="relative aspect-[4/3] overflow-hidden">
+              <img src="${p.cover}" alt="${p.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 bg-white/5">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+              <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-lg bg-black/60 text-[11px]">${p.category}</span>
+                <span class="text-[11px] bg-black/60 px-2.5 py-1 rounded-lg">${p.year}</span>
+              </div>
+            </div>
+            <div class="p-4">
+              <h3 class="font-semibold">${p.title}</h3>
+              <p class="text-white/60 text-sm mt-1 line-clamp-2">${p.description}</p>
+              <div class="mt-3 flex flex-wrap gap-2">${tags}</div>
+            </div>
+          </button>
+          <div class="px-4 pb-4 -mt-2 flex gap-2">
+            <a href="${p.live}" target="_blank" class="flex-1 text-center px-3 py-2 rounded-lg bg-blue-500/90 hover:bg-blue-600 font-medium text-sm">Abrir</a>
+          </div>
+        </article>
+      `;
+    }
+
+    function applyFilters(list) {
+      const cat = filterCategory.value;
+      const tech = filterTech.value;
+      const query = search.value.trim().toLowerCase();
+
+      return list.filter(p => {
+        const byCat = (cat === 'all' || p.category === cat);
+        const byTech = (tech === 'all' || p.tech.includes(tech));
+        const hay = (p.title + ' ' + (p.client||'') + ' ' + p.category + ' ' + p.tech.join(' ')).toLowerCase();
+        const bySearch = query === '' || hay.includes(query);
+        return byCat && byTech && bySearch;
+      });
+    }
+
+    function applySort(list) {
+      const s = sortBy.value;
+      const copy = [...list];
+      if (s === 'recent') {
+        copy.sort((a,b) => (b.year ?? 0) - (a.year ?? 0) || a.title.localeCompare(b.title));
+      } else if (s === 'alpha') {
+        copy.sort((a,b) => a.title.localeCompare(b.title));
+      }
+      return copy;
+    }
+
+    function render() {
+      const filtered = applySort(applyFilters(projects));
+      grid.innerHTML = filtered.map(cardTemplate).join('');
+      emptyState.classList.toggle('hidden', filtered.length > 0);
+      bindOpenModal(filtered);
+    }
+
+    const modal = document.getElementById('modal');
+    const modalImg = document.getElementById('modalImg');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalTags = document.getElementById('modalTags');
+    const modalLive = document.getElementById('modalLive');
+    const closeModalBtn = document.getElementById('closeModal');
+    const backBtn = document.getElementById('backToPortfolio');
+
+    function openModal(p) {
+      modalImg.src = p.cover;
+      modalTitle.textContent = p.title;
+      modalDesc.textContent = p.description;
+      modalTags.innerHTML = p.tech.map(t => `<span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs">${t}</span>`).join('');
+      modalLive.href = p.live;
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal(){ modal.classList.add('hidden'); document.body.style.overflow = ''; }
+    closeModalBtn.addEventListener('click', closeModal);
+    if (backBtn) backBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e)=>{ if(e.target===modal) closeModal(); });
+    window.addEventListener('keydown', (e)=>{ if(e.key==='Escape' && !modal.classList.contains('hidden')) closeModal(); });
+
+    function bindOpenModal(currentList) {
+      document.querySelectorAll('.open-modal').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const slug = btn.getAttribute('data-slug');
+          const proj = currentList.find(p => p.slug === slug) || projects.find(p => p.slug === slug);
+          if (proj) openModal(proj);
+        });
+      });
+    }
+
+    [filterCategory, filterTech, sortBy].forEach(el => el.addEventListener('change', render));
+    search.addEventListener('input', render);
+
+    render();
+  </script>
+</body>
+</html>
